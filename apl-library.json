@@ -1,0 +1,20 @@
+{
+  "name": "click_help_colors",
+  "package": "click-help-colors",
+  "version": "1.0.0",
+  "title": "مكتبة click_help_colors — مكتبة click_help_colors للغة APL للغة APL",
+  "description": "مكتبة click_help_colors للغة APL. كلمات عربية للغة APL تلف حزمة click_help_colors.",
+  "entry": "click_help_colors_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "click-help-colors"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "click_help_colors"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-click_help_colors"
+}
