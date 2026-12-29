@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة click_help_colors للغة APL
 
 مكتبة click_help_colors للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `click_help_colors`.
